@@ -2,6 +2,8 @@
 
 A Python and CUDA experiment comparing CPU and GPU image enlargement with bilinear interpolation.
 
+> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -50,13 +52,3 @@ python -c "from bilinear_interpolation import calculate_image; calculate_image('
 
 PyCUDA is imported at module level, including when you use the CPU functions.
 Keep the working directory at the repository root so `kernel.cu` can be found.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
