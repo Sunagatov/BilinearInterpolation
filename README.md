@@ -1,14 +1,30 @@
-# Bilinear Interpolation
+<div align="center">
+  <h1>Bilinear Interpolation</h1>
+  <p><strong>🖼️ Compare NumPy and CUDA implementations of bilinear image resizing.</strong></p>
+  <p>
+    <a href="#requirements">🧰 Requirements</a> ·
+    <a href="#run">▶️ Run</a> ·
+    <a href="data">🖼️ Samples</a> ·
+    <a href="https://github.com/Sunagatov/BilinearInterpolation/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="bilinear_interpolation.py"><img alt="Python" src="https://img.shields.io/badge/Python-245CA6?style=flat-square"></a>
+    <a href="kernel.cu"><img alt="PyCUDA" src="https://img.shields.io/badge/PyCUDA-357A38?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Python and CUDA experiment comparing CPU and GPU image enlargement with bilinear interpolation.
+> 🕰️ **2019 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2019.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🔬 Check one interpolation
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+At the centre of four neighbouring pixels, each pixel contributes a quarter of the result. With intensities 10, 30, 50 and 70, the interpolated intensity is **40**.
+
+Use [the supplied JPEG](data/cat2.jpg) with the [explicit example](#run). Compare the [NumPy reference](bilinear_interpolation.py) against the [GPU kernel](kernel.cu). Check that both arrays agree before comparing timings.
 
 ## What it does
 
